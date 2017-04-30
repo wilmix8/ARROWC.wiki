@@ -104,4 +104,50 @@ Program-1:
 }
 
 }
+======================================================================================================
+ARROWCPART2(SEE2) is a powerful big sky P.L invented in JDollar(JWEB) by wilmix jemin j at year 2016.
 
+ARROWC is Used with JDollar(Part1) invented by wilmix jemin j at year 2016.
+
+ARROWC Part2 consists of framework and langauages
+
+but ARROWC Part2 consists of only frameworks.
+
+
+THE LIST OF Latest Frameworks with Merits
+============================================
+
+
+JEEJ -> used for enterprise
+
+JSYNC -> Async enterprise Programming used with JEEJ
+
+Odollar -> Simillar to Jdk1.7 features
+
+Oplus -> Used in US It sector.
+
+Tdollar -> can be used as a helper framework of ARROWC to eliminate ARROWC demerits.
+
+Wsharp -> contains shortest statements and utilities.
+
+It itself act like a framework
+
+Petal -> It is used with VJAVA, JAVA, JDollar(JWEB) professionals
+
+VSlASH -> SIMILLAR to struts -spring orm framework.
+
+WHTML -> Used with WEB and HTML
+
+VJAVA -> Simillar to Jdk1.6 Features.
+
+ADollar -> It is used in Advanced Business.
+
+AWEB => it is an american framework based on Arrowc used in American sector.
+
+BHTML and CSP => it is an Banking framework invented in JDollar(JWEB).
+
+
+SAUCER => ARROWC WEBDESIGN
+
+WSTAR AND WXML => for graphics and forms and reports etc.
+=============================================================================
