@@ -208,3 +208,8 @@ SAUCER => ARROWC WEBDESIGN
 
 WSTAR AND WXML => for graphics and forms and reports etc.
 
+
+Note:
+=====
+
+ARROWC Advanced Business: It is focused with JDollar(JWEB) Advanced Business.
